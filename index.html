@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculate your monthly loan EMI, interest and total repayment.">
+  <title>EMI Calculator | Credit Samadhaan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="container">
+
+    <header class="header">
+      <div class="brand">CREDIT SAMADHAAN</div>
+      <h1>Loan EMI Calculator</h1>
+      <p>Plan your loan repayments with confidence.</p>
+      <p>Calculate your monthly EMI, interest and total payment.</p>
+    </header>
+
+    <div class="calculator">
+
+      <section class="inputs" aria-label="Loan details">
+
+        <div class="input-group">
+          <label for="amount">Loan Amount (₹)</label>
+          <input type="number" id="amount"
+            placeholder="Example: 500000"
+            min="0.01" step="any">
+          <p class="hint">Enter your principal loan amount.</p>
+        </div>
+
+        <div class="input-group">
+          <label for="rate">Annual Interest Rate (%)</label>
+          <input type="number" id="rate"
+            placeholder="Example: 10"
+            min="0" step="any">
+          <p class="hint">Enter the yearly interest rate.</p>
+        </div>
+
+        <div class="input-group">
+          <label for="tenure">Loan Tenure (Years)</label>
+          <input type="number" id="tenure"
+            placeholder="Example: 5"
+            min="0.01" max="100" step="any">
+          <p class="hint">Enter the loan duration in years.</p>
+        </div>
+
+        <div class="buttons">
+          <button type="button" id="calculateBtn" class="calculate">
+            Calculate EMI
+          </button>
+
+          <button type="button" id="resetBtn" class="reset">
+            Reset
+          </button>
+        </div>
+
+        <p id="error" class="error" role="alert"></p>
+
+      </section>
+
+      <section class="result" aria-live="polite">
+
+        <h2>EMI Breakdown</h2>
+
+        <p class="emi-label">Your Monthly EMI</p>
+        <div class="emi" id="emi">₹0.00</div>
+
+        <div class="detail">
+          <span>Principal Amount</span>
+          <strong id="principal">₹0.00</strong>
+        </div>
+
+        <div class="detail">
+          <span>Total Interest</span>
+          <strong id="interest">₹0.00</strong>
+        </div>
+
+        <div class="detail">
+          <span>Total Payment</span>
+          <strong id="total">₹0.00</strong>
+        </div>
+
+        <div class="detail">
+          <span>Number of EMIs</span>
+          <strong id="months">0</strong>
+        </div>
+
+      </section>
+    </div>
+
+    <section class="tips">
+      <h2>Tips for Better Credit Health</h2>
+
+      <ul>
+        <li>Pay every loan EMI and credit card bill on time.</li>
+        <li>Keep credit card balances well below the available limit.</li>
+        <li>Avoid applying for multiple loans in a short period.</li>
+        <li>Check your credit reports regularly for errors.</li>
+        <li>Get incorrect credit report information corrected.</li>
+      </ul>
+
+      <a href="https://creditsamadhaan.com/guides/how-to-improve-cibil-score/"
+         target="_blank" rel="noopener noreferrer">
+        Read our guide: How to Improve Your CIBIL Score →
+      </a>
+    </section>
+
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong>
+      This calculator provides an estimated EMI. Actual repayment
+      amounts may vary depending on lender terms, fees and charges.
+    </div>
+
+    <footer>
+      EMI Calculator | Credit Samadhaan | For estimation purposes only.
+    </footer>
+
+  </main>
+</body>
+</html>
